@@ -1,0 +1,8 @@
+[package]
+name = "pagechange"
+version = "0.1.0"
+edition = "2021"
+description = "Detect meaningful page content changes, ignoring whitespace noise"
+license = "MIT"
+authors = ["Lính Chí Cốt"]
+keywords = ["monitoring","diff","web"]
